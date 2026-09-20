@@ -2,7 +2,7 @@
 layout: page
 title: Tucson Zillow Value Lens
 description: A Chrome extension prototype for estimating future value, sale outcomes, and holding costs directly on Tucson-area Zillow listing pages.
-img: assets/img/project-tucson-zillow-value-lens-demo.jpg
+img: assets/img/project-zillow-chrome-cover.svg
 importance: 4
 category: side project
 related_publications: false
@@ -31,6 +31,7 @@ Instead of switching across spreadsheets, tax notes, and mortgage calculators, t
 The prototype is tailored for Tucson-area browsing and uses regional assumptions for neighborhoods and zip codes such as `85718`, `85750`, `85737`, `85704`, `85741`, `85742`, and `85749`.
 
 Highlights:
+
 - bilingual interface in English and Chinese
 - compact side panel designed for quick listing comparison
 - mortgage-aware sale and holding analysis
@@ -38,10 +39,12 @@ Highlights:
 - designed as a practical product-style prototype rather than a spreadsheet workflow
 
 Access:
+
 - If you are interested in trying the extension, please contact me directly by email or LinkedIn.
 - The code and package are not publicly linked from this page.
 
 Notes:
+
 - This is a prototype and uses heuristic page parsing rather than an official Zillow API.
 - Estimates are directional and should not be treated as legal, tax, or appraisal advice.
 - FIRPTA shown in the extension is modeled as withholding, not final tax liability.
