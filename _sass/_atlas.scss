@@ -1,0 +1,47 @@
+.atlas-demo {
+  line-height: 1.65;
+
+  .atlas-intro { max-width: 48rem; }
+  .atlas-status { font-size: 0.875rem; color: var(--global-theme-color); }
+  .atlas-links { display: flex; flex-wrap: wrap; gap: 0.75rem 1.5rem; margin: 1.25rem 0 2rem; font-weight: 500; }
+
+  .atlas-stages {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    list-style: none;
+    padding: 1.5rem 0;
+    margin: 0 0 2.5rem;
+    border-top: 1px solid var(--global-divider-color);
+    border-bottom: 1px solid var(--global-divider-color);
+    counter-reset: stage;
+
+    li { counter-increment: stage; }
+    strong { display: block; font-weight: 500; margin-bottom: 0.5rem; }
+    strong::before { content: "0" counter(stage) " / "; color: var(--global-theme-color); }
+    span { display: block; font-size: 0.9rem; }
+  }
+
+  h2 { font-size: 1.7rem; }
+  .atlas-caption { color: var(--global-text-color-light); font-size: 0.875rem; line-height: 1.6; }
+  .atlas-scenario { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--global-divider-color); }
+  h3 { font-size: 1.3rem; font-weight: 500; }
+  h3 > span { color: var(--global-theme-color); margin-right: 0.5rem; }
+  .atlas-video-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; margin-top: 1.25rem; align-items: start; }
+  figure { margin: 0; min-width: 0; }
+  figcaption { margin-bottom: 0.65rem; }
+  figcaption strong { display: block; font-size: 1rem; }
+  figcaption span { display: block; font-size: 0.8rem; color: var(--global-text-color-light); }
+  video { display: block; width: 100%; height: auto; border-radius: 0.4rem; background: var(--global-card-bg-color); }
+  .atlas-video-link { display: inline-block; margin-top: 0.5rem; font-size: 0.85rem; }
+  a:focus-visible, video:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
+  #demonstrations { scroll-margin-top: 5rem; }
+}
+
+@media (max-width: 575px) {
+  .atlas-demo {
+    .atlas-stages, .atlas-video-pair { grid-template-columns: 1fr; }
+    .atlas-stages { gap: 1rem; }
+    .atlas-video-pair { gap: 1.75rem; }
+  }
+}

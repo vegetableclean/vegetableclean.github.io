@@ -1,0 +1,40 @@
+.about-research {
+  line-height: 1.75;
+  .about-lead { font-size: 1.25rem; line-height: 1.65; font-weight: 400; }
+  .about-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; margin: 1.5rem 0 0; font-weight: 500; }
+  .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
+  .about-research-areas { clear: both; padding-top: 1.75rem; }
+  h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
+  h3 { font-size: 1.05rem; font-weight: 500; line-height: 1.5; margin-bottom: .5rem; }
+  .about-directions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.75rem; }
+  .about-directions p { font-size: .95rem; margin-bottom: 0; }
+  .about-expertise { margin-bottom: 0; }
+  .about-expertise > div { display: grid; grid-template-columns: 5rem minmax(0, 1fr); gap: 1rem; margin-top: .75rem; }
+  dt { font-weight: 500; }
+  dd { margin: 0; }
+  .about-papers { list-style: none; padding: 0; margin: 0; }
+  .about-papers li { margin-bottom: 1.25rem; }
+  .about-papers a { font-weight: 500; }
+  .about-papers span { display: block; font-size: .85rem; color: var(--global-text-color); opacity: .75; margin-top: .2rem; }
+  .about-all-papers { display: inline-block; font-weight: 500; }
+  .about-education > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.5rem; margin-bottom: 1.4rem; }
+  .about-education p { margin-bottom: .25rem; }
+  .about-date, .about-detail { font-size: .875rem; color: var(--global-text-color); opacity: .75; }
+  .about-date { padding-top: .15rem; }
+  a { overflow-wrap: anywhere; color: var(--global-theme-color); }
+  a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
+}
+@media (max-width: 575px) {
+  .about-research {
+    .about-directions { grid-template-columns: 1fr; gap: 1.25rem; }
+    .about-education > div { grid-template-columns: 1fr; gap: .2rem; }
+    .about-lead { font-size: 1.15rem; }
+    .about-expertise > div { grid-template-columns: 1fr; gap: .15rem; }
+  }
+}
+
+.about-page .profile .more-info { font-family: inherit; font-size: .85rem; line-height: 1.6; color: var(--global-text-color); opacity: .75; }
+.about-page .profile .more-info p { margin: .2rem 0; }
+@media (max-width: 575px) {
+  .about-page .profile { max-width: 240px; margin: 0 auto 1.5rem; float: none !important; }
+}

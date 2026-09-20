@@ -2,38 +2,32 @@
 layout: about
 title: about
 permalink: /
-subtitle: Electrical and Computer Engineering, University of Arizona</a>.
-
+display_name: Chieh (Emery) Tsai
+subtitle: Ph.D. Researcher | Safety-Critical Autonomous Systems & Control
 profile:
   align: right
   image: chieh.jpg
   image_circular: false
   more_info: >
-    <p>1230 E. Speedway Blvd.</p>
-    <p>Tucson, AZ 85721</p>
-
+    <p>Electrical &amp; Computer Engineering</p>
+    <p>University of Arizona &middot; Tucson, AZ</p>
 selected_papers: false
-social: true
-
+social: false
 announcements:
   enabled: false
-  scrollable: true
-  limit: 5
-
 latest_posts:
   enabled: false
-  scrollable: true
-  limit: 3
 ---
 
-Hi, thanks for stopping by.
+<div class="about-research">
+  <div class="about-intro">
+    <p>Hi, thanks for stopping by. I am a <strong>Ph.D. researcher in Electrical and Computer Engineering</strong> at the <a href="https://ece.engineering.arizona.edu/">University of Arizona</a>, advised by Prof. <a href="https://ece.engineering.arizona.edu/faculty-staff/faculty/salim-hariri/">Salim Hariri</a> and Prof. <a href="https://profiles.arizona.edu/person/hrastgoftar">Hossein Rastgoftar</a>. I began my doctoral studies in September 2024. I am also a Graduate Research Assistant in the <a href="https://nsfcac.org/">Autonomic Computing Lab</a>. Before joining Arizona, I earned my <strong>M.S. in Electronic &amp; Computer Engineering</strong> from the <a href="https://ece.ntust.edu.tw/index.php?Lang=en">National Taiwan University of Science and Technology</a>, where I studied from 2020 to 2023.</p>
+    <p>My research focuses on <strong>safe and resilient autonomy</strong>: helping autonomous systems operate reliably under sensor faults, disturbances, and changing conditions. I work on <a href="{{ '/publications/#tsai2026racf' | relative_url }}">resilient sensing and control</a>, <a href="{{ '/publications/#tsai2026learning' | relative_url }}">safe reinforcement learning</a>, and <a href="{{ '/publications/#tsai2026mission' | relative_url }}">runtime assurance</a>, connecting these methods to physical experiments with autonomous vehicles and UAVs, including Quanser QCar/QDrone and <a href="{{ '/research/atlas/' | relative_url }}">Crazyflie formations</a>. Our research projects also include collaborations with industry partners, including <strong><a href="https://www.tfvector.com/company">Vector</a></strong> and <strong><a href="https://loch.io/">LOCH</a></strong>. I am honored to serve as a <strong>reviewer for <a href="https://www.ieee-ras.org/publications/t-ase/">IEEE Transactions on Automation Science and Engineering (T-ASE)</a></strong> in 2026. Feel free to contact me at <a href="mailto:vegetableclean@arizona.edu">vegetableclean [at] arizona.edu</a>.</p>
+    <div class="about-links">
+      <a href="mailto:vegetableclean@arizona.edu">Email me</a>
+      <a href="{{ '/publications/' | relative_url }}">Publications</a>
+      <a href="{{ '/research/atlas/' | relative_url }}">ATLAS flight demonstrations <span aria-hidden="true">&nearr;</span></a>
+    </div>
+  </div>
 
-I am a PhD student in Electrical and Computer Engineering at the [University of Arizona](https://ece.engineering.arizona.edu/), advised by Prof. [Salim Hariri](https://ece.engineering.arizona.edu/faculty-staff/faculty/salim-hariri/) in the [Autonomic Computing Laboratory](https://nsfcac.org/).
-
-My research focuses on autonomous safety and resilience at the intersection of AI, cybersecurity, and cyber-physical systems, with current work on autonomous vehicles, [Quanser QCar2](https://www.quanser.com/products/qcar-2/), and quadcopter-related platforms.
-
-Before joining Arizona, I received my M.S. in Electronics and Computer Engineering from the [National Taiwan University of Science and Technology](https://ece.ntust.edu.tw/index.php?Lang=en). My master's work was completed under [Prof. Chang-Hong Lin](https://www.et.ntust.edu.tw/et/faculty.php?user=chlin&lang=en) in the **MERGE Lab**, where I worked on deep learning and generative image models. I later joined [VIP Lab](https://sites.google.com/view/viplabntust/) and worked on satellite-image super-resolution and object-level applications on remote sensing imagery.
-
-I received an IEEE Best Master Thesis Award, a Best Presentation Award at ICSSE 2024, and an honorable mention in Taiwan's Pickathon robotics and AI competition.
-
-Outside the lab, I enjoy music, play multiple instruments, and love animals.
+</div>

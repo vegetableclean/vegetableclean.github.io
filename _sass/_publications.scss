@@ -1,0 +1,124 @@
+.publication-intro {
+  max-width: 44rem;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+
+  p { margin-bottom: 0.65rem; }
+}
+
+.publication-scholar-link { font-weight: 500; }
+
+.publication-search {
+  margin: 1.75rem 0 0;
+
+  label { display: block; font-weight: 500; margin-bottom: 0.5rem; }
+
+  .bibsearch-form-input {
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 0.5rem;
+    color: var(--global-text-color);
+    background: var(--global-card-bg-color);
+    font-size: 1rem;
+
+    &:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 3px; }
+  }
+}
+
+.publication-search-status {
+  min-height: 1.5em;
+  margin: 0.5rem 0 0;
+  font-size: 0.875rem;
+  color: var(--global-text-color-light);
+}
+
+.publications {
+  margin-top: 1rem;
+
+  h2.bibliography {
+    text-align: left;
+    color: var(--global-text-color);
+    font-size: 1.4rem;
+    font-weight: 500;
+    margin: 2.25rem 0 1.5rem;
+    padding-top: 1.25rem;
+  }
+
+  ol.bibliography > li {
+    padding-bottom: 1.75rem;
+    margin-bottom: 1.75rem;
+    border-bottom: 1px solid var(--global-divider-color);
+
+    &:last-child { border-bottom: 0; padding-bottom: 0; }
+
+    .publication-entry { align-items: flex-start; }
+
+    .publication-visual {
+      figure { margin: 0; }
+      .preview {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        background: #fff;
+        border: 1px solid var(--global-divider-color);
+        padding: 0;
+        box-sizing: border-box;
+      }
+    }
+
+    .publication-type {
+      color: var(--global-theme-color);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+      margin-bottom: 0.4rem;
+    }
+
+    .title {
+      font-size: 1.12rem;
+      line-height: 1.45;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+      a { color: var(--global-text-color); }
+      a:hover { color: var(--global-theme-color); }
+    }
+
+    .author { font-size: 0.92rem; line-height: 1.65; margin-bottom: 0.35rem; }
+    .periodical { font-size: 0.9rem; line-height: 1.6; }
+    .periodical:empty { display: none; }
+    .links { margin-top: 0.7rem; display: flex; flex-wrap: wrap; gap: 0.4rem; }
+    .links a.btn { margin: 0; border-radius: 0.35rem; font-size: 0.75rem; }
+    a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 3px; }
+  }
+}
+
+@media (max-width: 575px) {
+  .publications ol.bibliography > li .publication-visual {
+    margin-bottom: 1rem;
+  }
+}
+
+// Wide architecture diagrams need more horizontal space and their natural height.
+.publications ol.bibliography > li .publication-entry--wide {
+  .publication-visual, .publication-copy {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+  .publication-visual .preview {
+    height: auto;
+    padding: 0;
+  }
+}
+@media (max-width: 575px) {
+  .publications ol.bibliography > li .publication-entry--wide {
+    .publication-visual, .publication-copy {
+      flex: 0 0 100%;
+      max-width: 100%;
+    }
+  }
+}
