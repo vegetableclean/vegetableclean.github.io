@@ -31,6 +31,9 @@ _styles: |
   .web-cv .cv-entry:last-child { margin-bottom: 0; }
   .web-cv .cv-date { color: var(--global-text-color-light); font-size: .86rem; padding-top: .1rem; }
   .web-cv .cv-entry p { margin-bottom: .25rem; }
+  .web-cv .cv-school { display: flex; align-items: flex-start; gap: .8rem; }
+  .web-cv .cv-school-icon { display: inline-flex; flex: 0 0 2.55rem; align-items: center; justify-content: center; width: 2.55rem; height: 2.55rem; border: 1px solid var(--global-divider-color); border-radius: .45rem; color: var(--global-theme-color); font-size: .85rem; font-weight: 700; letter-spacing: -.02em; line-height: 1; }
+  .web-cv .cv-school-content { min-width: 0; }
   .web-cv .cv-gpa { color: var(--global-theme-color); font-size: 1.12rem; font-weight: 700; }
   .web-cv .cv-education-secondary { opacity: .88; }
   .web-cv .cv-research-list, .web-cv .cv-awards { list-style: none; padding: 0; margin: 0; }
@@ -89,8 +92,8 @@ _styles: |
 
   <section class="cv-section" id="education" aria-labelledby="education-heading">
     <h2 id="education-heading">Education</h2>
-    <div class="cv-entry"><div class="cv-date">2024&ndash;Present</div><div><h3>University of Arizona</h3><p>Ph.D., Electrical and Computer Engineering</p><p class="cv-muted">Graduate research in the Autonomic Computing Lab.</p><p class="cv-gpa">GPA 4.00 / 4.00</p></div></div>
-    <div class="cv-entry"><div class="cv-date">2020&ndash;2023</div><div><h3>National Taiwan University of Science and Technology (Taiwan Tech)</h3><p>M.S., Electronic and Computer Engineering</p><p>GPA 3.8 / 4.0</p></div></div>
+    <div class="cv-entry"><div class="cv-date">2024&ndash;Present</div><div class="cv-school"><span class="cv-school-icon" aria-hidden="true">UA</span><div class="cv-school-content"><h3>University of Arizona</h3><p>Ph.D., Electrical and Computer Engineering</p><p class="cv-muted">Graduate research in the Autonomic Computing Lab.</p><p class="cv-gpa">GPA 4.00 / 4.00</p></div></div></div>
+    <div class="cv-entry"><div class="cv-date">2020&ndash;2023</div><div class="cv-school"><span class="cv-school-icon" aria-hidden="true">TT</span><div class="cv-school-content"><h3>National Taiwan University of Science and Technology (Taiwan Tech)</h3><p>M.S., Electronic and Computer Engineering</p><p>GPA 3.8 / 4.0</p></div></div></div>
     <div class="cv-entry cv-education-secondary"><div class="cv-date">2016&ndash;2020</div><div><h3>National Chi Nan University</h3><p>B.S., Electrical and Computer Engineering &middot; GPA 3.75 / 4.0</p></div></div>
   </section>
 
