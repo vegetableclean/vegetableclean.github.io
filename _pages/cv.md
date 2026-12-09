@@ -86,7 +86,7 @@ _styles: |
     <div class="cv-highlights">
       <div class="cv-highlight"><strong>Ph.D. researcher &middot; 4.00 / 4.00 GPA</strong><span>Electrical and Computer Engineering, University of Arizona.</span></div>
       <div class="cv-highlight"><strong>M.S. in Electronic and Computer Engineering</strong><span>National Taiwan University of Science and Technology (Taiwan Tech).</span></div>
-      <div class="cv-highlight"><strong>IEEE Best Thesis Award</strong></div>
+      <div class="cv-highlight"><strong>IEEE Best Thesis Award</strong><span>M.S. thesis</span></div>
       <div class="cv-highlight"><strong>Academic reviewer</strong><span>IEEE Transactions on Automation Science and Engineering (T-ASE) and the 2026 American Control Conference (ACC).</span></div>
       <div class="cv-highlight"><strong>Research from theory to experiments</strong><span>Autonomous vehicles, UAVs, and safety-critical control.</span></div>
       <div class="cv-highlight"><strong>Industry research collaboration</strong><span>Vector and LOCH on UAV work; AVIRTEK collaboration.</span><div class="cv-partners" aria-label="Industry collaborators"><a href="https://www.tfvector.com/company" aria-label="Vector"><img src="{{ '/assets/img/partner-vector.svg' | relative_url }}" alt="Vector" loading="lazy"></a><a href="https://loch.io/" aria-label="LOCH"><img src="{{ '/assets/img/partner-loch.png' | relative_url }}" alt="LOCH" loading="lazy"></a><a href="https://avirtek.com/" aria-label="AVIRTEK"><img src="{{ '/assets/img/partner-avirtek.png' | relative_url }}" alt="AVIRTEK" loading="lazy"></a></div></div>
@@ -136,7 +136,7 @@ _styles: |
 
   <section class="cv-section" id="honors" aria-labelledby="honors-heading">
     <h2 id="honors-heading">Honors and Awards</h2>
-    <ul class="cv-awards"><li><strong>IEEE Best Thesis Award</strong></li><li>Best Presentation Award, ICSSE</li><li>Meritorious Award, NCSIST Pickathon Robotic Arm Competition</li><li>Outstanding Undergraduate Capstone Project</li></ul>
+    <ul class="cv-awards"><li><strong>IEEE Best Thesis Award</strong> (M.S. thesis)</li><li>Best Presentation Award, ICSSE</li><li>Meritorious Award, NCSIST Pickathon Robotic Arm Competition</li><li>Outstanding Undergraduate Capstone Project</li></ul>
   </section>
 
   <section class="cv-section cv-service" id="service" aria-labelledby="service-heading">
