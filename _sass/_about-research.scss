@@ -1,7 +1,31 @@
 .about-research {
   line-height: 1.75;
   .about-lead { font-size: 1.25rem; line-height: 1.65; font-weight: 400; }
-  .about-links { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; margin: 1.5rem 0 0; font-weight: 500; }
+  .about-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .65rem;
+    margin: 1.5rem 0 0;
+
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      border: 1px solid var(--global-divider-color);
+      border-radius: .5rem;
+      color: var(--global-theme-color);
+      font-size: 1.15rem;
+      text-decoration: none;
+      transition: background-color .15s ease, border-color .15s ease;
+
+      &:hover, &:focus-visible {
+        background: var(--global-bg-color);
+        border-color: var(--global-theme-color);
+      }
+    }
+  }
   .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
   .about-research-areas { clear: both; padding-top: 1.75rem; }
   h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
