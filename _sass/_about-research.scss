@@ -73,7 +73,13 @@
   .about-featured-grid strong { font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
   .about-featured-grid span:last-child { font-size: .92rem; line-height: 1.55; }
   .about-featured-type { color: var(--global-text-color-light); font-size: .78rem; font-weight: 600; letter-spacing: .02em; }
-  .about-credentials { border-top: 1px solid var(--global-divider-color); color: var(--global-text-color-light); font-size: .87rem; margin: 1.5rem 0 0; padding-top: .8rem; }
+  .about-highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; margin-top: 1.3rem; padding-top: .9rem; border-top: 1px solid var(--global-divider-color); }
+  .about-highlight-label { display: block; color: var(--global-text-color-light); font-size: .76rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .about-highlight p { margin: .35rem 0 0; font-size: .88rem; line-height: 1.6; }
+  .about-highlight strong { font-weight: 600; }
+  .about-partners { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .4rem; }
+  .about-partners a { display: inline-flex; align-items: center; justify-content: center; height: 2.35rem; padding: .4rem .5rem; border: 1px solid var(--global-divider-color); border-radius: .3rem; background: #fff; }
+  .about-partners img { display: block; width: auto; height: 1.3rem; max-width: 5.6rem; object-fit: contain; }
   .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
   .about-research-areas { clear: both; padding-top: 1.75rem; }
   h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
@@ -95,6 +101,7 @@
 @media (max-width: 575px) {
   .about-research {
     .about-featured-grid { grid-template-columns: 1fr; }
+    .about-highlights { grid-template-columns: 1fr; gap: .85rem; }
     .about-directions { grid-template-columns: 1fr; gap: 1.25rem; }
     .about-expertise > div { grid-template-columns: 1fr; gap: .15rem; }
   }

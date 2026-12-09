@@ -36,7 +36,20 @@ latest_posts:
       <a href="mailto:{{ site.data.socials.email }}" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email</span></a>
     </nav>
     <p class="about-contact">vegetableclean [at] arizona.edu</p>
-    <p class="about-credentials">IEEE Best Thesis Award &middot; Reviewer service: IEEE T-ASE and ACC (2026) &middot; Industry collaborations with Vector, LOCH, and AVIRTEK</p>
+    <div class="about-highlights">
+      <div class="about-highlight">
+        <span class="about-highlight-label">Recognition &amp; service</span>
+        <p><strong>IEEE Best Thesis Award</strong><br>Reviewer service: IEEE T-ASE and ACC (2026)</p>
+      </div>
+      <div class="about-highlight">
+        <span class="about-highlight-label">Industry collaborations</span>
+        <div class="about-partners" aria-label="Industry collaborators">
+          <a href="https://www.tfvector.com/company" aria-label="Vector"><img src="{{ '/assets/img/partner-vector.svg' | relative_url }}" alt="Vector" loading="lazy"></a>
+          <a href="https://loch.io/" aria-label="LOCH"><img src="{{ '/assets/img/partner-loch.png' | relative_url }}" alt="LOCH" loading="lazy"></a>
+          <a href="https://avirtek.com/" aria-label="AVIRTEK"><img src="{{ '/assets/img/partner-avirtek.png' | relative_url }}" alt="AVIRTEK" loading="lazy"></a>
+        </div>
+      </div>
+    </div>
   </div>
 
   <section class="about-education" aria-labelledby="about-education-heading">
