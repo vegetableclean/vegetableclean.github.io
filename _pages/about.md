@@ -26,9 +26,9 @@ latest_posts:
     <p>My research also involves industry collaborations with <a href="https://www.tfvector.com/company">Vector</a>, <a href="https://loch.io/">LOCH</a>, and <a href="https://avirtek.com/">AVIRTEK</a>. As part of my <strong>academic service</strong>, I have served as a reviewer for <a href="https://www.ieee-ras.org/publications/t-ase/">IEEE Transactions on Automation Science and Engineering (T-ASE)</a> and the 2026 American Control Conference (ACC).</p>
     <p>Feel free to contact me at <a href="mailto:vegetableclean@arizona.edu">vegetableclean [at] arizona.edu</a>.</p>
     <nav class="about-links" aria-label="Quick links">
-      <a href="mailto:vegetableclean@arizona.edu" aria-label="Email me" title="Email me"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
-      <a href="{{ '/publications/' | relative_url }}" aria-label="Publications" title="Publications"><i class="fa-solid fa-book-open" aria-hidden="true"></i></a>
-      <a href="{{ '/research/atlas/' | relative_url }}" aria-label="ATLAS flight demonstrations" title="ATLAS flight demonstrations"><i class="fa-solid fa-helicopter" aria-hidden="true"></i></a>
+      <a href="mailto:vegetableclean@arizona.edu" aria-label="Email me" title="Email me"><img src="{{ '/assets/img/about-email.svg' | relative_url }}" alt="" width="24" height="24"></a>
+      <a href="{{ '/publications/' | relative_url }}" aria-label="Publications" title="Publications"><img src="{{ '/assets/img/about-publications.svg' | relative_url }}" alt="" width="24" height="24"></a>
+      <a href="{{ '/research/atlas/' | relative_url }}" aria-label="ATLAS flight demonstrations" title="ATLAS flight demonstrations"><img src="{{ '/assets/img/about-atlas.svg' | relative_url }}" alt="" width="24" height="24"></a>
     </nav>
   </div>
 
