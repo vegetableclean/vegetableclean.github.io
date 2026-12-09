@@ -39,7 +39,7 @@ latest_posts:
     <div class="about-highlights">
       <div class="about-highlight">
         <span class="about-highlight-label">Recognition &amp; service</span>
-        <p><strong>IEEE Best Thesis Award</strong><br>Reviewer service: IEEE T-ASE and ACC (2026)</p>
+        <p><strong>IEEE Best Thesis Award</strong><br>Reviewer service: IEEE Transactions on Automation Science and Engineering (T-ASE) and the 2026 American Control Conference (ACC).</p>
       </div>
       <div class="about-highlight">
         <span class="about-highlight-label">Industry collaborations</span>
