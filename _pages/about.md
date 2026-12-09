@@ -29,6 +29,7 @@ latest_posts:
       <a href="{{ '/research/atlas/' | relative_url }}" aria-label="ATLAS flight demonstrations" title="ATLAS flight demonstrations"><img src="{{ '/assets/img/about-atlas.svg' | relative_url }}" alt="" width="24" height="24"></a>
     </nav>
     <p class="about-contact">vegetableclean [at] arizona.edu</p>
+    <p class="about-credentials">IEEE Best Thesis Award &middot; Reviewer for IEEE T-ASE and ACC 2026 &middot; Industry collaborations with Vector, LOCH, and AVIRTEK</p>
   </div>
 
   <section class="about-featured" aria-labelledby="about-featured-heading">
@@ -45,6 +46,5 @@ latest_posts:
         <span>Object-distance correction and closed-loop operation when sensing is unreliable. Read the publication record.</span>
       </a>
     </div>
-    <p class="about-credentials">IEEE Best Thesis Award · Reviewer for IEEE T-ASE and ACC 2026 · Industry collaborations with Vector, LOCH, and AVIRTEK</p>
   </section>
 </div>
