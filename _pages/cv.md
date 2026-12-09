@@ -4,7 +4,7 @@ title: CV
 permalink: /cv/
 nav: true
 nav_order: 5
-description: Academic CV of Chieh (Emery) Tsai: safety-critical autonomy, resilient control, robotics, and cyber-physical systems.
+description: "Academic CV of Chieh (Emery) Tsai: safety-critical autonomy, resilient control, robotics, and cyber-physical systems."
 _styles: |
   .web-cv { line-height: 1.65; }
   .web-cv a { color: var(--global-theme-color); }
