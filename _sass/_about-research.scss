@@ -1,32 +1,5 @@
 .about-research {
   line-height: 1.75;
-  .about-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: .65rem;
-    margin: 1.5rem 0 0;
-
-    a {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      width: 2.75rem;
-      height: 2.75rem;
-      border: 1px solid var(--global-divider-color);
-      border-radius: .5rem;
-      color: var(--global-theme-color);
-      font-size: 1.15rem;
-      text-decoration: none;
-      transition: background-color .15s ease, border-color .15s ease;
-
-      &:hover, &:focus-visible {
-        background: var(--global-bg-color);
-        border-color: var(--global-theme-color);
-      }
-
-      img { display: block; width: 1.5rem; height: 1.5rem; }
-    }
-  }
   .about-contact { color: var(--global-text-color-light); font-size: .9rem; margin: .55rem 0 0; }
   .about-socials { display: flex; flex-wrap: wrap; gap: .35rem .8rem; margin-top: 1rem; }
   .about-socials a, .about-social-pending { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.5rem; color: var(--global-text-color); font-size: .86rem; text-decoration: none; }

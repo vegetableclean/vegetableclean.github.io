@@ -23,11 +23,6 @@ latest_posts:
   <div class="about-intro">
     <p>I am a Ph.D. researcher in Electrical and Computer Engineering at the University of Arizona and a Graduate Research Assistant in the Autonomic Computing Lab, advised by Prof. Salim Hariri and Prof. Hossein Rastgoftar. I received my M.S. from National Taiwan University of Science and Technology.</p>
     <p>My research connects resilient sensing and control, safe reinforcement learning, and runtime assurance with experiments on autonomous vehicles and UAVs.</p>
-    <nav class="about-links" aria-label="Quick links">
-      <a href="mailto:vegetableclean@arizona.edu" aria-label="Email me" title="Email me"><img src="{{ '/assets/img/about-email.svg' | relative_url }}" alt="" width="24" height="24"></a>
-      <a href="{{ '/publications/' | relative_url }}" aria-label="Publications" title="Publications"><img src="{{ '/assets/img/about-publications.svg' | relative_url }}" alt="" width="24" height="24"></a>
-      <a href="{{ '/research/atlas/' | relative_url }}" aria-label="ATLAS flight demonstrations" title="ATLAS flight demonstrations"><img src="{{ '/assets/img/about-atlas.svg' | relative_url }}" alt="" width="24" height="24"></a>
-    </nav>
     <nav class="about-socials" aria-label="Profiles and contact">
       <a href="https://github.com/{{ site.data.socials.github_username }}" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></a>
       <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
