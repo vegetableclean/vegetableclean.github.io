@@ -157,6 +157,6 @@ _styles: |
   <section class="cv-section" id="teaching" aria-labelledby="teaching-heading">
     <h2 id="teaching-heading">Teaching and Additional Experience</h2>
     <div class="cv-entry"><div class="cv-date">2024&ndash;2026</div><div><h3>Teaching Assistant &middot; ECE 274A Digital Logic Laboratory</h3><p>University of Arizona; Fall 2024, Spring 2025, and Spring 2026. Supported hands-on Verilog, FPGA, and digital logic instruction. <a href="{{ '/teaching/' | relative_url }}">Teaching details</a></p></div></div>
-    <p class="cv-muted">Additional work includes a NIWC Pacific 5G Forensics training environment, Quanser-supported QCar/QDrone experiments through an advisor-led grant proposal, Crazyflie flight testing, and <a href="{{ '/projects/' | relative_url }}">robotics and engineering projects</a>.</p>
+    <p class="cv-muted">Additional work includes a NIWC Pacific 5G Forensics training environment, Quanser-supported QCar/QDrone experiments, Crazyflie flight testing, and <a href="{{ '/projects/' | relative_url }}">robotics and engineering projects</a>.</p>
   </section>
 </div>
