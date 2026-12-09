@@ -28,6 +28,22 @@
     }
   }
   .about-contact { color: var(--global-text-color-light); font-size: .9rem; margin: .55rem 0 0; }
+  .about-socials { display: flex; flex-wrap: wrap; gap: .35rem .8rem; margin-top: 1rem; }
+  .about-socials a, .about-social-pending { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.5rem; color: var(--global-text-color); font-size: .86rem; text-decoration: none; }
+  .about-socials a:hover, .about-socials a:focus-visible { color: var(--global-theme-color); text-decoration: underline; }
+  .about-socials i { font-size: 1.15rem; }
+  .about-social-pending { opacity: .45; cursor: default; }
+  .about-education { clear: both; padding-top: 1.7rem; }
+  .about-education h2 { font-size: 1.4rem; font-weight: 600; margin-bottom: .9rem; }
+  .about-education-grid { display: grid; gap: .65rem; }
+  .about-education-card { display: grid; grid-template-columns: 3.5rem minmax(0, 1fr); gap: .9rem; padding: .85rem 0; border-top: 1px solid var(--global-divider-color); }
+  .about-education-card img { display: block; width: 3.5rem; height: 3.5rem; object-fit: contain; }
+  .about-education-card h3 { margin: 0; font-size: 1rem; font-weight: 600; }
+  .about-education-card p { margin: .1rem 0 0; font-size: .88rem; color: var(--global-text-color-light); }
+  .about-education-card ul { margin: .4rem 0 0; padding-left: 1.1rem; font-size: .84rem; line-height: 1.55; }
+  .about-education-card li + li { margin-top: .2rem; }
+  .about-education-card a { color: inherit; text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: .15em; }
+  .about-education-card a:hover, .about-education-card a:focus-visible { color: var(--global-theme-color); }
   .about-featured { clear: both; padding-top: 2.2rem; }
   .about-featured h2 { font-size: 1.4rem; font-weight: 600; margin-bottom: 1rem; }
   .about-featured-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
@@ -73,10 +89,6 @@
   .about-papers a { font-weight: 500; }
   .about-papers span { display: block; font-size: .85rem; color: var(--global-text-color); opacity: .75; margin-top: .2rem; }
   .about-all-papers { display: inline-block; font-weight: 500; }
-  .about-education > div { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.5rem; margin-bottom: 1.4rem; }
-  .about-education p { margin-bottom: .25rem; }
-  .about-date, .about-detail { font-size: .875rem; color: var(--global-text-color); opacity: .75; }
-  .about-date { padding-top: .15rem; }
   a { overflow-wrap: anywhere; color: var(--global-theme-color); }
   a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
 }
@@ -84,7 +96,6 @@
   .about-research {
     .about-featured-grid { grid-template-columns: 1fr; }
     .about-directions { grid-template-columns: 1fr; gap: 1.25rem; }
-    .about-education > div { grid-template-columns: 1fr; gap: .2rem; }
     .about-expertise > div { grid-template-columns: 1fr; gap: .15rem; }
   }
 }

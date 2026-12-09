@@ -28,9 +28,40 @@ latest_posts:
       <a href="{{ '/publications/' | relative_url }}" aria-label="Publications" title="Publications"><img src="{{ '/assets/img/about-publications.svg' | relative_url }}" alt="" width="24" height="24"></a>
       <a href="{{ '/research/atlas/' | relative_url }}" aria-label="ATLAS flight demonstrations" title="ATLAS flight demonstrations"><img src="{{ '/assets/img/about-atlas.svg' | relative_url }}" alt="" width="24" height="24"></a>
     </nav>
+    <nav class="about-socials" aria-label="Profiles and contact">
+      <a href="https://github.com/{{ site.data.socials.github_username }}" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}" aria-label="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i><span>LinkedIn</span></a>
+      <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" aria-label="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Scholar</span></a>
+      {% if site.data.socials.orcid_id %}<a href="https://orcid.org/{{ site.data.socials.orcid_id }}" aria-label="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i><span>ORCID</span></a>{% else %}<span class="about-social-pending" title="ORCID profile not provided yet"><i class="ai ai-orcid" aria-hidden="true"></i><span>ORCID</span></span>{% endif %}
+      <a href="mailto:{{ site.data.socials.email }}" aria-label="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+    </nav>
     <p class="about-contact">vegetableclean [at] arizona.edu</p>
-    <p class="about-credentials">IEEE Best Thesis Award &middot; Reviewer for IEEE T-ASE and ACC 2026 &middot; Industry collaborations with Vector, LOCH, and AVIRTEK</p>
+    <p class="about-credentials">IEEE Best Thesis Award &middot; Reviewer service: IEEE T-ASE and ACC (2026) &middot; Industry collaborations with Vector, LOCH, and AVIRTEK</p>
   </div>
+
+  <section class="about-education" aria-labelledby="about-education-heading">
+    <h2 id="about-education-heading">Education &amp; advisors</h2>
+    <div class="about-education-grid">
+      <article class="about-education-card">
+        <img src="{{ '/assets/img/school-uarizona.png' | relative_url }}" alt="University of Arizona seal" width="56" height="56" loading="lazy">
+        <div>
+          <h3>Ph.D. in Electrical &amp; Computer Engineering</h3>
+          <p>University of Arizona · GPA 4.00/4.00</p>
+          <ul>
+            <li><a href="https://ecse.engineering.arizona.edu/faculty-staff/faculty/salim-hariri">Salim Hariri</a> · Professor Emeritus; <a href="https://nsfcac.org/leadership.html">ACL director and CAC co-director</a> · <a href="https://scholar.google.com/citations?user=4zbci_wAAAAJ" aria-label="Salim Hariri on Google Scholar">Scholar</a></li>
+            <li><a href="https://ame.engineering.arizona.edu/faculty-staff/faculty/hossein-rastgoftar">Hossein Rastgoftar</a> · Assistant Professor; <a href="https://smartlab.arizona.edu/">SMART Lab</a>, swarm robotics and resilient autonomy · <a href="https://scholar.google.com/citations?user=Zl7HEKUAAAAJ" aria-label="Hossein Rastgoftar on Google Scholar">Scholar</a></li>
+          </ul>
+        </div>
+      </article>
+      <article class="about-education-card">
+        <img src="{{ '/assets/img/school-taiwan-tech.png' | relative_url }}" alt="Taiwan Tech seal" width="56" height="56" loading="lazy">
+        <div>
+          <h3>M.S. in Electronic &amp; Computer Engineering</h3>
+          <p>National Taiwan University of Science and Technology · GPA 3.8/4.0</p>
+        </div>
+      </article>
+    </div>
+  </section>
 
   <section class="about-featured" aria-labelledby="about-featured-heading">
     <h2 id="about-featured-heading">Selected research</h2>
