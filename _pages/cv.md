@@ -65,7 +65,8 @@ _styles: |
     <a href="#education">Education</a>
     <a href="#experience">Experience</a>
     <a href="#expertise">Expertise</a>
-    <a href="#service">Honors &amp; service</a>
+    <a href="#honors">Honors &amp; teaching</a>
+    <a href="#service">Academic service</a>
   </nav>
 
   <section class="cv-section" id="profile" aria-labelledby="profile-heading">
@@ -118,11 +119,19 @@ _styles: |
     </div>
   </section>
 
-  <section class="cv-section" id="service" aria-labelledby="service-heading">
-    <h2 id="service-heading">Honors, service &amp; teaching</h2>
+  <section class="cv-section" id="honors" aria-labelledby="honors-heading">
+    <h2 id="honors-heading">Honors &amp; teaching</h2>
     <div class="cv-service">
       <div><h3>Honors &amp; awards</h3><ul><li>IEEE Best Thesis Award</li><li>Meritorious Award, NCSIST Pickathon Robotic Arm Competition</li><li>Best Presentation Award, ICSSE</li><li>Outstanding Undergraduate Capstone Project</li></ul></div>
-      <div><h3>Professional service</h3><p>Reviewer, IEEE Transactions on Automation Science and Engineering (T-ASE), 2026.</p><h3>Teaching</h3><p>ECE 274A Digital Logic Laboratory<br>University of Arizona &middot; 2024&ndash;2025</p></div>
+      <div><h3>Teaching</h3><p>ECE 274A Digital Logic Laboratory<br>University of Arizona &middot; 2024&ndash;2025</p></div>
     </div>
+  </section>
+
+  <section class="cv-section" id="service" aria-labelledby="service-heading">
+    <h2 id="service-heading">Academic Service</h2>
+    <h3>Journal Reviewer</h3>
+    <ul><li>IEEE Transactions on Automation Science and Engineering (T-ASE), 2026 &mdash; 2 manuscripts</li></ul>
+    <h3>Conference Reviewer</h3>
+    <ul><li>American Control Conference (ACC), 2026 &mdash; 1 manuscript</li></ul>
   </section>
 </div>
