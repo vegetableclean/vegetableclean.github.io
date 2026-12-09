@@ -96,7 +96,7 @@ _styles: |
   <section class="cv-section" id="education" aria-labelledby="education-heading">
     <h2 id="education-heading">Education</h2>
     <div class="cv-entry"><div class="cv-date">2024&ndash;Present</div><div class="cv-school"><span class="cv-school-icon" aria-hidden="true"><img src="{{ '/assets/img/school-uarizona.png' | relative_url }}" alt=""></span><div class="cv-school-content"><h3>University of Arizona</h3><p>Ph.D., Electrical and Computer Engineering</p><p class="cv-muted">Graduate research in the Autonomic Computing Lab.</p><p class="cv-gpa">GPA 4.00 / 4.00</p></div></div></div>
-    <div class="cv-entry"><div class="cv-date">2020&ndash;2023</div><div class="cv-school"><span class="cv-school-icon" aria-hidden="true"><img src="{{ '/assets/img/school-taiwan-tech.png' | relative_url }}" alt=""></span><div class="cv-school-content"><h3>National Taiwan University of Science and Technology (Taiwan Tech)</h3><p>M.S., Electronic and Computer Engineering</p><p>GPA 3.8 / 4.0</p></div></div></div>
+    <div class="cv-entry"><div class="cv-date">2020&ndash;2023</div><div class="cv-school"><span class="cv-school-icon" aria-hidden="true"><img src="{{ '/assets/img/school-taiwan-tech.png' | relative_url }}" alt=""></span><div class="cv-school-content"><h3>National Taiwan University of Science and Technology (Taiwan Tech)</h3><p>M.S., Electronic and Computer Engineering</p><p>GPA 3.8 / 4.0</p><p class="cv-muted">Advisor: <a href="https://www.et.ntust.edu.tw/et/faculty.php?user=chlin">Prof. Chang Hong Lin</a> (Professor and Vice Chair) · <a href="https://scholar.google.com/citations?user=9-S7q8UAAAAJ">Google Scholar</a></p></div></div></div>
   </section>
 
   <section class="cv-section" id="contributions" aria-labelledby="contributions-heading">

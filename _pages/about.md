@@ -73,6 +73,7 @@ latest_posts:
         <div>
           <h3>M.S. in Electronic &amp; Computer Engineering</h3>
           <p>National Taiwan University of Science and Technology · GPA 3.8/4.0</p>
+          <ul><li><a href="https://www.et.ntust.edu.tw/et/faculty.php?user=chlin">Chang Hong Lin</a> · Professor and Vice Chair, Department of Electronic and Computer Engineering · <a href="https://scholar.google.com/citations?user=9-S7q8UAAAAJ" aria-label="Chang Hong Lin on Google Scholar">Scholar</a></li></ul>
         </div>
       </article>
     </div>
