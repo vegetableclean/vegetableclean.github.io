@@ -21,7 +21,6 @@ latest_posts:
 
 <div class="about-research">
   <div class="about-intro">
-    <p class="about-lead">I develop methods for safe and resilient autonomous vehicles and robot teams, from control and learning to real-world experiments.</p>
     <p>I am a Ph.D. researcher in Electrical and Computer Engineering at the University of Arizona and a Graduate Research Assistant in the Autonomic Computing Lab, advised by Prof. Salim Hariri and Prof. Hossein Rastgoftar. I received my M.S. from National Taiwan University of Science and Technology.</p>
     <p>My research connects resilient sensing and control, safe reinforcement learning, and runtime assurance with experiments on autonomous vehicles and UAVs.</p>
     <nav class="about-links" aria-label="Quick links">
