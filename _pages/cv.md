@@ -27,6 +27,9 @@ _styles: |
   .web-cv .cv-highlight { border-left: 2px solid var(--global-theme-color); padding: .1rem .75rem; }
   .web-cv .cv-highlight strong { display: block; font-weight: 600; }
   .web-cv .cv-highlight span { display: block; font-size: .9rem; color: var(--global-text-color-light); }
+  .web-cv .cv-partners { display: flex; flex-wrap: wrap; gap: .45rem; margin-top: .5rem; }
+  .web-cv .cv-partners a { display: inline-flex; align-items: center; justify-content: center; height: 2.35rem; padding: .4rem .5rem; border: 1px solid var(--global-divider-color); border-radius: .3rem; background: #fff; }
+  .web-cv .cv-partners img { display: block; width: auto; height: 1.3rem; max-width: 5.6rem; object-fit: contain; }
   .web-cv .cv-entry { display: grid; grid-template-columns: 125px minmax(0, 1fr); gap: 1rem; margin-bottom: 1.35rem; }
   .web-cv .cv-entry:last-child { margin-bottom: 0; }
   .web-cv .cv-date { color: var(--global-text-color-light); font-size: .86rem; padding-top: .1rem; }
@@ -86,7 +89,7 @@ _styles: |
       <div class="cv-highlight"><strong>IEEE Best Thesis Award</strong></div>
       <div class="cv-highlight"><strong>Academic reviewer</strong><span>IEEE T-ASE and the 2026 American Control Conference.</span></div>
       <div class="cv-highlight"><strong>Research from theory to experiments</strong><span>Autonomous vehicles, UAVs, and safety-critical control.</span></div>
-      <div class="cv-highlight"><strong>Industry research collaboration</strong><span>Ongoing UAV work with <a href="https://www.tfvector.com/company">Vector</a> and <a href="https://loch.io/">LOCH</a>.</span></div>
+      <div class="cv-highlight"><strong>Industry research collaboration</strong><span>Vector and LOCH on UAV work; AVIRTEK collaboration.</span><div class="cv-partners" aria-label="Industry collaborators"><a href="https://www.tfvector.com/company" aria-label="Vector"><img src="{{ '/assets/img/partner-vector.svg' | relative_url }}" alt="Vector" loading="lazy"></a><a href="https://loch.io/" aria-label="LOCH"><img src="{{ '/assets/img/partner-loch.png' | relative_url }}" alt="LOCH" loading="lazy"></a><a href="https://avirtek.com/" aria-label="AVIRTEK"><img src="{{ '/assets/img/partner-avirtek.png' | relative_url }}" alt="AVIRTEK" loading="lazy"></a></div></div>
     </div>
   </section>
 
