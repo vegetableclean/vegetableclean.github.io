@@ -82,7 +82,7 @@ latest_posts:
     <h2 id="about-featured-heading">Selected research</h2>
     <div class="about-featured-grid">
       <article class="about-featured-card">
-        <video controls playsinline preload="none" poster="{{ '/assets/video/atlas/sparse-real.jpg' | relative_url }}" aria-label="ATLAS: five Crazyflies flying around obstacles">
+        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/atlas/sparse-real.jpg' | relative_url }}" aria-label="ATLAS: five Crazyflies flying around obstacles">
           <source src="{{ '/assets/video/atlas/sparse-real.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/research/atlas/#demonstrations' | relative_url }}">Watch the ATLAS flight demonstration</a>
         </video>
@@ -93,7 +93,7 @@ latest_posts:
         </a>
       </article>
       <article class="about-featured-card">
-        <video controls playsinline preload="none" poster="{{ '/assets/video/racf-qcar-poster.jpg' | relative_url }}" aria-label="RACF: autonomous QCar experiment on a physical test track">
+        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/racf-qcar-poster.jpg' | relative_url }}" aria-label="RACF: autonomous QCar experiment on a physical test track">
           <source src="{{ '/assets/video/racf-qcar-experiment.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/assets/video/racf-qcar-experiment.mp4' | relative_url }}">Watch the RACF experiment</a>
         </video>
@@ -106,3 +106,18 @@ latest_posts:
     </div>
   </section>
 </div>
+<script>
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const researchVideos = document.querySelectorAll('.about-featured video');
+    const videoObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.play().catch(() => {});
+        } else {
+          entry.target.pause();
+        }
+      });
+    }, { threshold: 0.25 });
+    researchVideos.forEach((video) => videoObserver.observe(video));
+  }
+</script>
