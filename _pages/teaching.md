@@ -2,41 +2,41 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Selected teaching experience and lab instruction.
+description: Digital logic laboratory instruction and project demonstrations.
 nav: true
 nav_order: 6
 ---
 
-I have served as a teaching assistant for **ECE 274A: Digital Logic Laboratory** in:
+<div class="teaching-page">
+  <p>I was a teaching assistant for <strong>ECE 274A: Digital Logic Laboratory</strong> in Fall 2024, Spring 2025, and Spring 2026. Students built and tested digital circuits on FPGA boards, moving from basic logic to clocked systems and finite state machines (FSMs).</p>
 
-- **Fall 2024**
-- **Spring 2025**
-- **Spring 2026**
+  <p><strong>Language:</strong> Verilog. <strong>Hardware:</strong> FPGA development boards. The labs covered combinational and sequential design, simulation and debugging, with Nand2Tetris-inspired exercises.</p>
 
-The lab focused on hands-on digital design using FPGA boards and Verilog, with instruction that moved from fundamentals to more advanced sequential systems. Across these offerings, I helped guide students through:
+  <section aria-labelledby="teaching-demos-title">
+    <h2 id="teaching-demos-title">Lab demonstrations</h2>
+    <div class="teaching-demos">
+      <figure class="teaching-demo">
+        <video autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/img/teaching-ping-pong-poster.jpg' | relative_url }}" aria-label="Ping pong game running on an FPGA board">
+          <source src="{{ '/assets/video/teaching-ping-pong.mp4' | relative_url }}" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+        <figcaption><strong>Ping pong game</strong><span>Buttons and LEDs demonstrate state changes on the FPGA board.</span></figcaption>
+      </figure>
+      <figure class="teaching-demo">
+        <video autoplay muted loop playsinline controls preload="metadata" poster="{{ '/assets/img/teaching-vending-machine-poster.jpg' | relative_url }}" aria-label="Vending machine logic running on an FPGA board">
+          <source src="{{ '/assets/video/teaching-vending-machine.mp4' | relative_url }}" type="video/mp4">
+          Your browser does not support this video.
+        </video>
+        <figcaption><strong>Vending machine</strong><span>Inputs advance a small FSM toward a candy output.</span></figcaption>
+      </figure>
+    </div>
+  </section>
 
-- digital logic foundations and hardware-oriented thinking
-- **Nand2Tetris-inspired** logic-building from basic components upward
-- combinational and **behavioral Verilog**
-- sequential logic design and clocked systems
-- **finite state machines**
-- practical FPGA implementation and debugging
+  <section class="teaching-fsm" aria-labelledby="teaching-fsm-title">
+    <h2 id="teaching-fsm-title">How the vending machine works</h2>
+    <p>In the course FSM exercise, each nickel moves the machine to the next amount. At 25¢, it releases candy, then returns to the waiting state. With no coin, it stays in its current state.</p>
+    <img src="{{ '/assets/img/teaching-vending-fsm.svg' | relative_url }}" alt="Simple state diagram: 0, 5, 10, 15, 20, and 25 cents; a nickel advances each state, and the 25-cent state releases candy." loading="lazy" width="960" height="210">
+  </section>
 
-Faculty mentors:
-
-- Fall: [Ratchaneekorn "Kay" Thamvichai](https://ece.engineering.arizona.edu/faculty-staff/faculty/ratchaneekorn-kay-thamvichai)
-- Spring: [Jyotikrishna Dass](https://ece.engineering.arizona.edu/faculty-staff/faculty/jyotikrishna-dass)
-
-Below are a couple of representative lab demos from later-stage projects. They are examples only, not a full list of course content.
-
-<div class="row">
-  <div class="col-sm-6 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/teaching-274a-project5.gif" title="ECE 274A project demo 1" class="img-fluid rounded z-depth-1" %}
-  </div>
-  <div class="col-sm-6 mt-3 mt-md-0">
-    {% include figure.liquid loading="eager" path="assets/img/teaching-274a-project6.gif" title="ECE 274A project demo 2" class="img-fluid rounded z-depth-1" %}
-  </div>
-</div>
-<div class="caption">
-  Representative FPGA lab demonstrations from ECE 274A: Digital Logic Laboratory.
+  <p class="teaching-mentors">Faculty mentors: <a href="https://ece.engineering.arizona.edu/faculty-staff/faculty/ratchaneekorn-kay-thamvichai">Ratchaneekorn “Kay” Thamvichai</a> (Fall) and <a href="https://ece.engineering.arizona.edu/faculty-staff/faculty/jyotikrishna-dass">Jyotikrishna Dass</a> (Spring).</p>
 </div>

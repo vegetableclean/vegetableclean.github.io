@@ -1,0 +1,46 @@
+.teaching-page {
+  max-width: 850px;
+  line-height: 1.7;
+
+  h2 { font-size: 1.3rem; margin: 2rem 0 .8rem; }
+
+  .teaching-demos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+  }
+
+  .teaching-demo {
+    min-width: 0;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: .45rem;
+  }
+
+  .teaching-demo video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #111;
+  }
+
+  .teaching-demo figcaption { padding: .7rem .9rem .85rem; font-size: .88rem; line-height: 1.5; }
+  .teaching-demo figcaption strong { display: block; font-size: .98rem; }
+  .teaching-demo figcaption span { display: block; color: var(--global-text-color-light); }
+
+  .teaching-fsm {
+    margin-top: 1.8rem;
+    padding-top: .1rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .teaching-fsm img { display: block; width: 100%; height: auto; margin-top: .7rem; }
+  .teaching-mentors { margin-top: 1.8rem; font-size: .88rem; color: var(--global-text-color-light); }
+  .teaching-mentors a { color: inherit; text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: .15em; }
+  .teaching-mentors a:hover, .teaching-mentors a:focus-visible { color: var(--global-theme-color); }
+}
+
+@media (max-width: 600px) {
+  .teaching-page .teaching-demos { grid-template-columns: 1fr; }
+}
