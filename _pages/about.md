@@ -35,16 +35,28 @@ latest_posts:
   <section class="about-featured" aria-labelledby="about-featured-heading">
     <h2 id="about-featured-heading">Selected research</h2>
     <div class="about-featured-grid">
-      <a href="{{ '/research/atlas/' | relative_url }}">
-        <span class="about-featured-type">Multi-robot autonomy · Submitted manuscript</span>
-        <strong>ATLAS: planning and real UAV flights</strong>
-        <span>Formation trajectories evaluated in simulation and flown by five physical Crazyflies. See the flight demonstrations.</span>
-      </a>
-      <a href="{{ '/publications/#tsai2026racf' | relative_url }}">
-        <span class="about-featured-type">Resilient sensing · Preprint</span>
-        <strong>RACF: resilient autonomous driving</strong>
-        <span>Object-distance correction and closed-loop operation when sensing is unreliable. Read the publication record.</span>
-      </a>
+      <article class="about-featured-card">
+        <video controls playsinline preload="none" poster="{{ '/assets/video/atlas/sparse-real.jpg' | relative_url }}" aria-label="ATLAS: five Crazyflies flying around obstacles">
+          <source src="{{ '/assets/video/atlas/sparse-real.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/research/atlas/#demonstrations' | relative_url }}">Watch the ATLAS flight demonstration</a>
+        </video>
+        <a class="about-featured-copy" href="{{ '/research/atlas/' | relative_url }}">
+          <span class="about-featured-type">Multi-robot autonomy · Submitted manuscript</span>
+          <strong>ATLAS: planning and real UAV flights</strong>
+          <span>Formation trajectories evaluated in simulation and flown by five physical Crazyflies. See the flight demonstrations.</span>
+        </a>
+      </article>
+      <article class="about-featured-card">
+        <video controls playsinline preload="none" poster="{{ '/assets/video/racf-qcar-poster.jpg' | relative_url }}" aria-label="RACF: autonomous QCar experiment on a physical test track">
+          <source src="{{ '/assets/video/racf-qcar-experiment.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/assets/video/racf-qcar-experiment.mp4' | relative_url }}">Watch the RACF experiment</a>
+        </video>
+        <a class="about-featured-copy" href="{{ '/publications/#tsai2026racf' | relative_url }}">
+          <span class="about-featured-type">Resilient sensing · Preprint</span>
+          <strong>RACF: resilient autonomous driving</strong>
+          <span>Object-distance correction and closed-loop operation when sensing is unreliable. Watch the QCar experiment or read the publication record.</span>
+        </a>
+      </article>
     </div>
   </section>
 </div>

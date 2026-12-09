@@ -31,17 +31,29 @@
   .about-featured { clear: both; padding-top: 2.2rem; }
   .about-featured h2 { font-size: 1.4rem; font-weight: 600; margin-bottom: 1rem; }
   .about-featured-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .about-featured-grid a {
+  .about-featured-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid var(--global-divider-color);
+    border-radius: .45rem;
+  }
+  .about-featured-card video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #111;
+  }
+  .about-featured-copy {
     display: flex;
     flex-direction: column;
     gap: .3rem;
     padding: 1rem 1.15rem;
-    border: 1px solid var(--global-divider-color);
-    border-radius: .45rem;
     color: var(--global-text-color);
     text-decoration: none;
   }
-  .about-featured-grid a:hover, .about-featured-grid a:focus-visible { border-color: var(--global-theme-color); color: var(--global-text-color); text-decoration: none; }
+  .about-featured-card:hover, .about-featured-card:focus-within { border-color: var(--global-theme-color); }
+  .about-featured-copy:hover, .about-featured-copy:focus-visible { color: var(--global-text-color); text-decoration: none; }
+  .about-featured-card video:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: -2px; }
   .about-featured-grid strong { font-size: 1.05rem; font-weight: 600; line-height: 1.45; }
   .about-featured-grid span:last-child { font-size: .92rem; line-height: 1.55; }
   .about-featured-type { color: var(--global-text-color-light); font-size: .78rem; font-weight: 600; letter-spacing: .02em; }
