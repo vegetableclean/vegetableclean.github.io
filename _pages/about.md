@@ -43,8 +43,15 @@ latest_posts:
           <a href="https://loch.io/" aria-label="LOCH"><img src="{{ '/assets/img/partner-loch.png' | relative_url }}" alt="LOCH" loading="lazy"></a>
           <a href="https://avirtek.com/" aria-label="AVIRTEK"><img src="{{ '/assets/img/partner-avirtek.png' | relative_url }}" alt="AVIRTEK" loading="lazy"></a>
         </div>
-        <div class="about-support"><span>Research sponsor</span><a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive" aria-label="Quanser Community Showcase"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a></div>
+        <div class="about-support"><span>Research sponsor</span><a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive" aria-label="QCar TouchDrive on Quanser's official GitHub showcase"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a></div>
         <p class="about-support-detail">QDrone &amp; QCar research support.</p>
+        <div class="about-quanser-projects">
+          <span>Featured in Quanser's Community Showcase</span>
+          <ul>
+            <li><a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive">QCar TouchDrive</a> · Phone-based control for physical and virtual QCar.</li>
+            <li><a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/2_research/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar2_ObstacleResilience">QCar 2 Obstacle Response &amp; Recovery</a> · Restoring safe behavior after software tampering.</li>
+          </ul>
+        </div>
       </div>
     </div>
   </div>

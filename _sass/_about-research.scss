@@ -58,6 +58,12 @@
   .about-support a { background: #111; border-color: #111; }
   .about-support img { max-width: 7rem; }
   .about-highlight .about-support-detail { margin-top: .3rem; color: var(--global-text-color-light); font-size: .82rem; }
+  .about-quanser-projects { margin-top: .55rem; }
+  .about-quanser-projects > span { color: var(--global-text-color-light); font-size: .78rem; }
+  .about-quanser-projects ul { margin: .3rem 0 0; padding-left: 1.1rem; font-size: .82rem; line-height: 1.55; }
+  .about-quanser-projects li + li { margin-top: .25rem; }
+  .about-quanser-projects a { color: inherit; text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: .15em; }
+  .about-quanser-projects a:hover, .about-quanser-projects a:focus-visible { color: var(--global-theme-color); }
   .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
   .about-research-areas { clear: both; padding-top: 1.75rem; }
   h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
