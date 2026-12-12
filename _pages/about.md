@@ -63,7 +63,7 @@ latest_posts:
         <img src="{{ '/assets/img/school-uarizona.png' | relative_url }}" alt="University of Arizona seal" width="56" height="56" loading="lazy">
         <div>
           <h3>Ph.D. in Electrical &amp; Computer Engineering</h3>
-          <p>University of Arizona · GPA 4.00/4.00</p>
+          <p>University of Arizona &middot; 2024&ndash;present &middot; GPA 4.00/4.00</p>
           <ul>
             <li><a href="https://ecse.engineering.arizona.edu/faculty-staff/faculty/salim-hariri">Salim Hariri</a> · Professor Emeritus; <a href="https://nsfcac.org/leadership.html">ACL director and CAC co-director</a> · <a href="https://scholar.google.com/citations?user=4zbci_wAAAAJ" aria-label="Salim Hariri on Google Scholar">Scholar</a></li>
             <li><a href="https://ame.engineering.arizona.edu/faculty-staff/faculty/hossein-rastgoftar">Hossein Rastgoftar</a> · Assistant Professor; <a href="https://smartlab.arizona.edu/">SMART Lab</a>, swarm robotics and resilient autonomy · <a href="https://scholar.google.com/citations?user=Zl7HEKUAAAAJ" aria-label="Hossein Rastgoftar on Google Scholar">Scholar</a></li>
@@ -74,8 +74,25 @@ latest_posts:
         <img src="{{ '/assets/img/school-taiwan-tech.png' | relative_url }}" alt="Taiwan Tech seal" width="56" height="56" loading="lazy">
         <div>
           <h3>M.S. in Electronic &amp; Computer Engineering</h3>
-          <p>National Taiwan University of Science and Technology · GPA 3.8/4.0</p>
+          <p>National Taiwan University of Science and Technology &middot; Graduated 2023 &middot; GPA 3.8/4.0</p>
           <ul><li><a href="https://www.et.ntust.edu.tw/et/faculty.php?user=chlin">Chang Hong Lin</a> · Professor and Vice Chair, Department of Electronic and Computer Engineering · <a href="https://scholar.google.com/citations?user=9-S7q8UAAAAJ" aria-label="Chang Hong Lin on Google Scholar">Scholar</a></li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-featured" aria-labelledby="about-ongoing-heading">
+    <h2 id="about-ongoing-heading">Ongoing research</h2>
+    <div class="about-featured-grid about-ongoing-grid">
+      <article class="about-featured-card">
+        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/go1-qp-navigation.jpg' | relative_url }}" aria-label="Go1 quadruped navigating around an obstacle in a physical experiment">
+          <source src="{{ '/assets/video/go1-qp-navigation.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/assets/video/go1-qp-navigation.mp4' | relative_url }}">Watch the Go1 experiment</a>
+        </video>
+        <div class="about-featured-copy">
+          <span class="about-featured-type">Legged robotics &middot; Ongoing research</span>
+          <strong>Safe quadruped mobile manipulation</strong>
+          <span>Developing unified QP-based control for coordinated locomotion and manipulation. Initial Go1 experiments demonstrate real-time navigation and obstacle avoidance.</span>
         </div>
       </article>
     </div>
