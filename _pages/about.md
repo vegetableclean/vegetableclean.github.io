@@ -82,8 +82,8 @@ latest_posts:
   </section>
 
   <section class="about-featured" aria-labelledby="about-ongoing-heading">
-    <h2 id="about-ongoing-heading">Ongoing research</h2>
-    <div class="about-featured-grid about-ongoing-grid">
+    <h2 id="about-ongoing-heading">Ongoing research &amp; capabilities</h2>
+    <div class="about-featured-grid">
       <article class="about-featured-card">
         <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/go1-qp-navigation.jpg' | relative_url }}" aria-label="Go1 quadruped navigating around an obstacle in a physical experiment">
           <source src="{{ '/assets/video/go1-qp-navigation.mp4' | relative_url }}" type="video/mp4">
@@ -93,6 +93,17 @@ latest_posts:
           <span class="about-featured-type">Legged robotics &middot; Ongoing research</span>
           <strong>Safe quadruped mobile manipulation</strong>
           <span>Developing unified QP-based control for coordinated locomotion and manipulation. Initial Go1 experiments demonstrate real-time navigation and obstacle avoidance.</span>
+        </div>
+      </article>
+      <article class="about-featured-card">
+        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/f450-flight-demo.jpg' | relative_url }}" aria-label="F450 drone taking off, flying, and landing">
+          <source src="{{ '/assets/video/f450-flight-demo.mp4' | relative_url }}" type="video/mp4">
+          <a href="{{ '/assets/video/f450-flight-demo.mp4' | relative_url }}">Watch the F450 flight demonstration</a>
+        </video>
+        <div class="about-featured-copy">
+          <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
+          <strong>From hardware to flight</strong>
+          <span>Research-driven experience in soldering, UAV assembly, flight-controller setup, Raspberry Pi payload integration, and flight testing. I have also used code to command an F450 in Guided mode.</span>
         </div>
       </article>
     </div>

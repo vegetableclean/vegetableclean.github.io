@@ -20,7 +20,6 @@
   .about-featured { clear: both; padding-top: 2.2rem; }
   .about-featured h2 { font-size: 1.4rem; font-weight: 600; margin-bottom: 1rem; }
   .about-featured-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .about-ongoing-grid { max-width: calc(50% - .5rem); grid-template-columns: minmax(0, 1fr); }
   .about-featured-card {
     min-width: 0;
     overflow: hidden;
@@ -86,7 +85,6 @@
 @media (max-width: 575px) {
   .about-research {
     .about-featured-grid { grid-template-columns: 1fr; }
-    .about-ongoing-grid { max-width: none; }
     .about-highlights { grid-template-columns: 1fr; gap: .85rem; }
     .about-directions { grid-template-columns: 1fr; gap: 1.25rem; }
     .about-expertise > div { grid-template-columns: 1fr; gap: .15rem; }
