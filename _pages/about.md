@@ -118,7 +118,7 @@ latest_posts:
     <h2 id="about-ongoing-heading">Ongoing research &amp; capabilities</h2>
     <div class="about-featured-grid">
       <article class="about-featured-card">
-        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/go1-qp-navigation.jpg' | relative_url }}" aria-label="Go1 quadruped navigating around an obstacle in a physical experiment">
+        <video controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/video/go1-qp-navigation.jpg' | relative_url }}" aria-label="Go1 quadruped navigating around an obstacle in a physical experiment">
           <source src="{{ '/assets/video/go1-qp-navigation.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/assets/video/go1-qp-navigation.mp4' | relative_url }}">Watch the Go1 experiment</a>
         </video>
@@ -129,14 +129,14 @@ latest_posts:
         </div>
       </article>
       <article class="about-featured-card">
-        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/f450-flight-demo-cropped.jpg' | relative_url }}" aria-label="Code-controlled F450 drone taking off, flying, and landing">
+        <video controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/video/f450-flight-demo-cropped.jpg' | relative_url }}" aria-label="Code-controlled F450 drone taking off, flying, and landing">
           <source src="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}">Watch the automated F450 flight demonstration</a>
         </video>
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
           <strong>UAV engineering &amp; automated flight</strong>
-          <span>I build UAVs from scratch, repair them, fly outdoors, and design Raspberry Pi-based payloads. The F450 video shows an automated, code-controlled flight.</span>
+          <span>Building and repairing UAVs from the component level has deepened my respect for hardware design. I also fly outdoors, design Raspberry Pi-based payloads, and program automated flight, as shown in the F450 video.</span>
         </div>
       </article>
     </div>
