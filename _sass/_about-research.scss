@@ -55,8 +55,10 @@
   .about-partners img, .about-support img { display: block; width: auto; height: 1.3rem; max-width: 5.6rem; object-fit: contain; }
   .about-support { display: flex; align-items: center; gap: .65rem; margin-top: .55rem; }
   .about-support span { color: var(--global-text-color-light); font-size: .78rem; }
-  .about-support a { width: 2.7rem; height: 2.7rem; padding: .15rem; }
-  .about-support img { width: 2.35rem; height: 2.35rem; max-width: none; }
+  .about-support a { gap: .35rem; height: auto; padding: .3rem 0; border: 0; background: transparent; color: var(--global-text-color); font-size: .82rem; text-decoration: none; }
+  .about-support a:hover strong, .about-support a:focus-visible strong { text-decoration: underline; }
+  .about-support img { width: 1.15rem; height: 1.15rem; max-width: none; }
+  .about-support strong { font-weight: 600; }
   .about-highlight .about-support-detail { margin-top: .3rem; color: var(--global-text-color-light); font-size: .82rem; }
   .about-quanser-open-source { margin-top: .5rem; }
   .about-quanser-open-source > span { display: block; margin-bottom: .2rem; color: var(--global-text-color-light); font-size: .76rem; }

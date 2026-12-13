@@ -48,7 +48,7 @@ latest_posts:
           <a href="https://loch.io/" aria-label="LOCH"><img src="{{ '/assets/img/partner-loch.png' | relative_url }}" alt="LOCH" loading="lazy"></a>
           <a href="https://avirtek.com/" aria-label="AVIRTEK"><img src="{{ '/assets/img/partner-avirtek.png' | relative_url }}" alt="AVIRTEK" loading="lazy"></a>
         </div>
-        <div class="about-support"><span>Research sponsor</span><a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/quanser-community-logo.jpg' | relative_url }}" alt="Quanser" loading="lazy"></a></div>
+        <div class="about-support"><span>Research sponsor</span><a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/quanser-official-icon.png' | relative_url }}" alt="" loading="lazy"><strong>Quanser</strong></a></div>
         <p class="about-support-detail">QDrone &amp; QCar research support.</p>
         <div class="about-quanser-open-source">
           <span>Open source &middot; Featured by Quanser</span>
