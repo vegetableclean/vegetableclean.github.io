@@ -21,6 +21,11 @@ latest_posts:
 
 <div class="about-research">
   <div class="about-intro">
+    <figure class="about-quote">
+      <blockquote>“Hardware is hard.”</blockquote>
+      <figcaption>— <a href="https://engineering.stanford.edu/news/future-robotics">Jeannette Bohg</a>, Stanford University</figcaption>
+      <p class="about-quote-response">Resilience is not just what I research.<br><strong>It is what I practice.</strong></p>
+    </figure>
     <p>I am a Ph.D. researcher in Electrical and Computer Engineering at the University of Arizona and a Graduate Research Assistant in the Autonomic Computing Lab, advised by Prof. Salim Hariri and Prof. Hossein Rastgoftar. I received my M.S. from National Taiwan University of Science and Technology.</p>
     <p>My research connects resilient sensing and control, safe reinforcement learning, and runtime assurance with experiments on autonomous vehicles and UAVs.</p>
     <nav class="about-socials" aria-label="Profiles and contact">
@@ -131,7 +136,7 @@ latest_posts:
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
           <strong>From hardware to automated flight</strong>
-          <span>Hardware is hard—especially after a rough landing. I build UAVs from scratch, repair them, fly outdoors, and design Raspberry Pi-based payloads. This F450 flight is automated through code, not manually piloted.</span>
+          <span>I build UAVs from scratch, repair them, fly outdoors, and design Raspberry Pi-based payloads. This F450 flight is automated through code, not manually piloted.</span>
         </div>
       </article>
     </div>

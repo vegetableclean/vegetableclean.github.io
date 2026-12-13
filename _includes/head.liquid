@@ -30,6 +30,9 @@
   type="text/css"
   href="{{ site.third_party_libraries.google_fonts.url.fonts }}"
 >
+{% if page.layout == 'about' %}
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&amp;display=swap">
+{% endif %}
 
 <!-- Code Syntax Highlighting -->
 <link

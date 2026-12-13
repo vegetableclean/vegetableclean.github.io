@@ -1,5 +1,11 @@
 .about-research {
   line-height: 1.75;
+  .about-quote { display: flow-root; margin: .1rem 0 1.25rem; padding: .2rem 0 .2rem 1rem; border-left: 3px solid var(--global-theme-color); }
+  .about-quote blockquote { margin: 0; color: var(--global-text-color); font-family: "DM Serif Display", Georgia, serif; font-size: clamp(1.6rem, 3vw, 2.15rem); font-style: italic; line-height: 1.2; }
+  .about-quote figcaption { margin-top: .35rem; color: var(--global-text-color-light); font-size: .78rem; }
+  .about-quote figcaption a { color: inherit; text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: .14em; }
+  .about-quote-response { margin: .8rem 0 0; font-family: "DM Serif Display", Georgia, serif; font-size: clamp(1rem, 1.65vw, 1.2rem); line-height: 1.4; }
+  .about-quote-response strong { font-weight: normal; color: var(--global-theme-color); }
   .about-contact { color: var(--global-text-color-light); font-size: .9rem; margin: .55rem 0 0; }
   .about-socials { display: flex; flex-wrap: wrap; gap: .35rem .8rem; margin-top: 1rem; }
   .about-socials a, .about-social-pending { display: inline-flex; align-items: center; gap: .35rem; min-height: 2.5rem; color: var(--global-text-color); font-size: .86rem; text-decoration: none; }
