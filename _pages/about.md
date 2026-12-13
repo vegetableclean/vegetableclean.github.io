@@ -103,7 +103,7 @@ latest_posts:
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
           <strong>From hardware to flight</strong>
-          <span>Research-driven experience in soldering, UAV assembly, flight-controller setup, Raspberry Pi payload integration, and flight testing. I have also used code to command an F450 in Guided mode.</span>
+          <span>My research has also involved building UAVs from scratch, troubleshooting and repairing them, outdoor flight testing, and Raspberry Pi-based payload design. I also configure flight controllers and use code to command Guided-mode flight.</span>
         </div>
       </article>
     </div>
