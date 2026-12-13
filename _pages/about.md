@@ -48,8 +48,7 @@ latest_posts:
           <a href="https://loch.io/" aria-label="LOCH"><img src="{{ '/assets/img/partner-loch.png' | relative_url }}" alt="LOCH" loading="lazy"></a>
           <a href="https://avirtek.com/" aria-label="AVIRTEK"><img src="{{ '/assets/img/partner-avirtek.png' | relative_url }}" alt="AVIRTEK" loading="lazy"></a>
         </div>
-        <div class="about-support"><span>Research sponsor</span><a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a></div>
-        <p class="about-support-detail">QDrone &amp; QCar research support.</p>
+        <div class="about-support"><span>Research grant support</span><a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a></div>
         <div class="about-quanser-open-source">
           <span>Selected for Quanser's<br><strong>Official Community Showcase <span role="img" aria-label="sparkles">✨</span></strong></span>
           <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive"><i class="fa-brands fa-github" aria-hidden="true"></i><strong>QCar TouchDrive</strong></a>
