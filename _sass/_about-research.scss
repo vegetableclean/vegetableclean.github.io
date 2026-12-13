@@ -93,11 +93,11 @@
 
 .about-page .profile .more-info { font-family: inherit; font-size: .85rem; line-height: 1.6; color: var(--global-text-color); }
 .about-page .profile .more-info > p { margin: .2rem 0; opacity: .75; }
-.about-page .profile .about-quote { margin: 1.15rem 0 0; padding: .1rem 0 .1rem .8rem; border-left: 3px solid var(--global-theme-color); }
-.about-page .profile .about-quote blockquote { margin: 0; padding: 0; border: 0; color: var(--global-text-color); font-family: "Sacramento", cursive; font-size: 1.65rem; font-weight: 400; line-height: 1.25; }
-.about-page .profile .about-quote figcaption { margin-top: .25rem; color: var(--global-text-color-light); font-size: .7rem; line-height: 1.4; }
+.about-page .profile .about-quote { margin: .85rem 0 0; padding: .1rem 0 .1rem .7rem; border-left: 2px solid var(--global-theme-color); }
+.about-page .profile .about-quote blockquote { margin: 0; padding: 0; border: 0; color: var(--global-text-color); font-family: "Sacramento", cursive; font-size: 1.5rem; font-weight: 400; line-height: 1.2; }
+.about-page .profile .about-quote figcaption { margin-top: .2rem; color: var(--global-text-color-light); font-size: .65rem; line-height: 1.35; }
 .about-page .profile .about-quote figcaption a { color: inherit; text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: .14em; }
-.about-page .profile .about-quote-response { margin: .75rem 0 0; font-family: "Sacramento", cursive; font-size: 1.2rem; font-weight: 400; line-height: 1.3; }
+.about-page .profile .about-quote-response { margin: .5rem 0 0; font-family: "Sacramento", cursive; font-size: 1.1rem; font-weight: 400; line-height: 1.25; }
 .about-page .profile .about-quote-response strong { font-weight: 400; color: var(--global-theme-color); }
 @media (max-width: 575px) {
   .about-page .profile { max-width: 240px; margin: 0 auto 1.5rem; float: none !important; }
