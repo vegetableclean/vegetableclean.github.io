@@ -60,10 +60,11 @@
   .about-support img { width: 1.15rem; height: 1.15rem; max-width: none; }
   .about-support strong { font-weight: 600; }
   .about-highlight .about-support-detail { margin-top: .3rem; color: var(--global-text-color-light); font-size: .82rem; }
-  .about-quanser-open-source { margin-top: .5rem; }
-  .about-quanser-open-source > span { display: block; margin-bottom: .2rem; color: var(--global-text-color); font-size: .8rem; font-weight: 600; }
-  .about-quanser-open-source > a { display: flex; align-items: center; gap: .45rem; padding: .3rem 0; color: var(--global-text-color); font-size: .82rem; line-height: 1.35; text-decoration: none; }
-  .about-quanser-open-source > a i { flex: 0 0 auto; color: var(--global-theme-color); font-size: 1.15rem; }
+  .about-quanser-open-source { margin-top: .7rem; padding: .55rem .7rem; border: 1px solid var(--global-divider-color); border-left: 3px solid #ed1c24; border-radius: .3rem; background: var(--global-card-bg-color); }
+  .about-quanser-open-source > span { display: block; padding-bottom: .45rem; color: var(--global-text-color-light); font-size: .73rem; line-height: 1.35; }
+  .about-quanser-open-source > span strong { display: inline-block; margin-top: .05rem; color: var(--global-text-color); font-size: .95rem; font-weight: 700; }
+  .about-quanser-open-source > a { display: flex; align-items: center; gap: .45rem; padding: .35rem 0; border-top: 1px solid var(--global-divider-color); color: var(--global-text-color); font-size: .82rem; line-height: 1.35; text-decoration: none; }
+  .about-quanser-open-source > a i { flex: 0 0 auto; color: var(--global-text-color); font-size: 1.15rem; }
   .about-quanser-open-source > a strong { font-weight: 600; }
   .about-quanser-open-source > a:hover strong, .about-quanser-open-source > a:focus-visible strong { text-decoration: underline; }
   .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
