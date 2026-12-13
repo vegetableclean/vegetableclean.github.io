@@ -103,7 +103,7 @@ latest_posts:
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
           <strong>From hardware to flight</strong>
-          <span>My research has also involved building UAVs from scratch, troubleshooting and repairing them, outdoor flight testing, and Raspberry Pi-based payload design. I also configure flight controllers and use code to command Guided-mode flight.</span>
+          <span>Hardware is hard—especially after a rough landing. I build UAVs from scratch, repair them, conduct outdoor flights, and design Raspberry Pi-based payloads.</span>
         </div>
       </article>
     </div>
