@@ -136,11 +136,19 @@ latest_posts:
   </section>
 
   <section class="about-open-source" aria-labelledby="about-open-source-heading">
-    <h2 id="about-open-source-heading">Open-source engineering</h2>
-    <p class="about-open-source-intro">Featured in Quanser's Community Showcase</p>
+    <div class="about-open-source-header">
+      <div>
+        <h2 id="about-open-source-heading">Open-source engineering</h2>
+        <p class="about-open-source-intro">Featured in Quanser's Community Showcase</p>
+      </div>
+      <div class="about-open-source-brands">
+        <a href="https://github.com/vegetableclean" aria-label="Open-source work on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <span aria-hidden="true">+</span>
+        <a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a>
+      </div>
+    </div>
     <div class="about-open-source-grid">
       <article class="about-open-source-card">
-        <div class="about-open-source-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
         <div class="about-open-source-content">
           <span class="about-open-source-label">Open source &middot; QCar</span>
           <h3>QCar TouchDrive</h3>
@@ -152,7 +160,6 @@ latest_posts:
         </div>
       </article>
       <article class="about-open-source-card">
-        <div class="about-open-source-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
         <div class="about-open-source-content">
           <span class="about-open-source-label">Open source &middot; QCar 2</span>
           <h3>Obstacle Response &amp; Recovery</h3>

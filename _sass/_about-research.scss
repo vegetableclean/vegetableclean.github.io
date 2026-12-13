@@ -59,12 +59,17 @@
   .about-support img { max-width: 7rem; }
   .about-highlight .about-support-detail { margin-top: .3rem; color: var(--global-text-color-light); font-size: .82rem; }
   .about-open-source { clear: both; padding-top: 2.2rem; }
+  .about-open-source-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-bottom: 1rem; }
   .about-open-source h2 { margin: 0; font-size: 1.4rem; font-weight: 600; }
-  .about-open-source-intro { margin: .1rem 0 1rem; color: var(--global-text-color-light); font-size: .88rem; }
+  .about-open-source-intro { margin: .1rem 0 0; color: var(--global-text-color-light); font-size: .88rem; }
+  .about-open-source-brands { display: flex; align-items: center; gap: .65rem; }
+  .about-open-source-brands > a:first-child { color: var(--global-text-color); font-size: 2rem; line-height: 1; }
+  .about-open-source-brands > span { color: var(--global-text-color-light); font-size: .9rem; }
+  .about-open-source-brands > a:last-child { display: grid; place-items: center; min-height: 2.35rem; padding: .35rem .5rem; border-radius: .3rem; background: #111; }
+  .about-open-source-brands img { display: block; width: 6.5rem; height: auto; }
   .about-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .about-open-source-card { display: grid; grid-template-columns: 3rem minmax(0, 1fr); align-items: start; gap: .9rem; min-width: 0; padding: 1.1rem; border: 1px solid var(--global-divider-color); border-radius: .45rem; background: var(--global-card-bg-color); }
+  .about-open-source-card { min-width: 0; padding: 1.1rem; border: 1px solid var(--global-divider-color); border-radius: .45rem; background: var(--global-card-bg-color); }
   .about-open-source-card:hover, .about-open-source-card:focus-within { border-color: var(--global-theme-color); }
-  .about-open-source-icon { display: grid; place-items: center; width: 3rem; height: 3rem; border: 1px solid var(--global-divider-color); border-radius: .45rem; color: var(--global-theme-color); font-size: 1.7rem; }
   .about-open-source-label { display: block; color: var(--global-text-color-light); font-size: .76rem; font-weight: 600; letter-spacing: .02em; }
   .about-open-source-card h3 { margin: .2rem 0 .35rem; font-size: 1.05rem; font-weight: 600; line-height: 1.35; }
   .about-open-source-card p { margin: 0; font-size: .88rem; line-height: 1.55; }
