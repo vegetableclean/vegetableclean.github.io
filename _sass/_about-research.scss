@@ -55,28 +55,15 @@
   .about-partners img, .about-support img { display: block; width: auto; height: 1.3rem; max-width: 5.6rem; object-fit: contain; }
   .about-support { display: flex; align-items: center; gap: .65rem; margin-top: .55rem; }
   .about-support span { color: var(--global-text-color-light); font-size: .78rem; }
-  .about-support a { background: #111; border-color: #111; }
-  .about-support img { max-width: 7rem; }
+  .about-support a { width: 2.7rem; height: 2.7rem; padding: .15rem; }
+  .about-support img { width: 2.35rem; height: 2.35rem; max-width: none; }
   .about-highlight .about-support-detail { margin-top: .3rem; color: var(--global-text-color-light); font-size: .82rem; }
-  .about-open-source { clear: both; padding-top: 2.2rem; }
-  .about-open-source-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem 1rem; margin-bottom: 1rem; }
-  .about-open-source h2 { margin: 0; font-size: 1.4rem; font-weight: 600; }
-  .about-open-source-intro { margin: .1rem 0 0; color: var(--global-text-color-light); font-size: .88rem; }
-  .about-open-source-brands { display: flex; align-items: center; gap: .5rem; }
-  .about-open-source-brands a { display: grid; place-items: center; width: 3.75rem; height: 3.75rem; border: 1px solid var(--global-divider-color); border-radius: .35rem; background: #fff; }
-  .about-open-source-brands a:hover, .about-open-source-brands a:focus-visible { border-color: var(--global-theme-color); }
-  .about-open-source-brands > a:first-child { color: #171515; font-size: 2.15rem; line-height: 1; }
-  .about-open-source-brands img { display: block; width: 3.3rem; height: 3.3rem; object-fit: contain; }
-  .about-open-source-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
-  .about-open-source-card { min-width: 0; padding: 1.1rem; border: 1px solid var(--global-divider-color); border-radius: .45rem; background: var(--global-card-bg-color); }
-  .about-open-source-card:hover, .about-open-source-card:focus-within { border-color: var(--global-theme-color); }
-  .about-open-source-label { display: block; color: var(--global-text-color-light); font-size: .76rem; font-weight: 600; letter-spacing: .02em; }
-  .about-open-source-card h3 { margin: .2rem 0 .35rem; font-size: 1.05rem; font-weight: 600; line-height: 1.35; }
-  .about-open-source-card p { margin: 0; font-size: .88rem; line-height: 1.55; }
-  .about-open-source-links { display: flex; flex-wrap: wrap; gap: .35rem 1rem; margin-top: .85rem; }
-  .about-open-source-links a { color: var(--global-theme-color); font-size: .82rem; font-weight: 600; text-decoration: none; }
-  .about-open-source-links a:hover, .about-open-source-links a:focus-visible { text-decoration: underline; }
-  .about-open-source-links i { margin-left: .15rem; font-size: .6rem; }
+  .about-quanser-open-source { margin-top: .5rem; }
+  .about-quanser-open-source > span { display: block; margin-bottom: .2rem; color: var(--global-text-color-light); font-size: .76rem; }
+  .about-quanser-open-source > a { display: flex; align-items: center; gap: .45rem; padding: .3rem 0; color: var(--global-text-color); font-size: .82rem; line-height: 1.35; text-decoration: none; }
+  .about-quanser-open-source > a i { flex: 0 0 auto; color: var(--global-theme-color); font-size: 1.15rem; }
+  .about-quanser-open-source > a strong { font-weight: 600; }
+  .about-quanser-open-source > a:hover strong, .about-quanser-open-source > a:focus-visible strong { text-decoration: underline; }
   .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
   .about-research-areas { clear: both; padding-top: 1.75rem; }
   h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
@@ -98,7 +85,6 @@
 @media (max-width: 575px) {
   .about-research {
     .about-featured-grid { grid-template-columns: 1fr; }
-    .about-open-source-grid { grid-template-columns: 1fr; }
     .about-highlights { grid-template-columns: 1fr; gap: .85rem; }
     .about-directions { grid-template-columns: 1fr; gap: 1.25rem; }
     .about-expertise > div { grid-template-columns: 1fr; gap: .15rem; }
