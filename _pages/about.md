@@ -143,8 +143,7 @@ latest_posts:
       </div>
       <div class="about-open-source-brands">
         <a href="https://github.com/vegetableclean" aria-label="Open-source work on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
-        <span aria-hidden="true">+</span>
-        <a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a>
+        <a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/quanser-community-logo.jpg' | relative_url }}" alt="Quanser" loading="lazy"></a>
       </div>
     </div>
     <div class="about-open-source-grid">
