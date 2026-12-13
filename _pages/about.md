@@ -11,6 +11,11 @@ profile:
   more_info: >
     <p>Electrical &amp; Computer Engineering</p>
     <p>University of Arizona &middot; Tucson, AZ</p>
+    <figure class="about-quote">
+      <blockquote>“Hardware is hard.”</blockquote>
+      <figcaption>— <a href="https://engineering.stanford.edu/news/future-robotics">Jeannette Bohg</a>, Stanford University</figcaption>
+      <p class="about-quote-response">Resilience is not just what I research.<br><strong>It is what I practice.</strong></p>
+    </figure>
 selected_papers: false
 social: false
 announcements:
@@ -21,11 +26,6 @@ latest_posts:
 
 <div class="about-research">
   <div class="about-intro">
-    <figure class="about-quote">
-      <blockquote>“Hardware is hard.”</blockquote>
-      <figcaption>— <a href="https://engineering.stanford.edu/news/future-robotics">Jeannette Bohg</a>, Stanford University</figcaption>
-      <p class="about-quote-response">Resilience is not just what I research.<br><strong>It is what I practice.</strong></p>
-    </figure>
     <p>I am a Ph.D. researcher in Electrical and Computer Engineering at the University of Arizona and a Graduate Research Assistant in the Autonomic Computing Lab, advised by Prof. Salim Hariri and Prof. Hossein Rastgoftar. I received my M.S. from National Taiwan University of Science and Technology.</p>
     <p>My research connects resilient sensing and control, safe reinforcement learning, and runtime assurance with experiments on autonomous vehicles and UAVs.</p>
     <nav class="about-socials" aria-label="Profiles and contact">
