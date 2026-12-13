@@ -96,14 +96,14 @@ latest_posts:
         </div>
       </article>
       <article class="about-featured-card">
-        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/f450-flight-demo-cropped.jpg' | relative_url }}" aria-label="F450 drone taking off, flying, and landing">
+        <video controls muted loop playsinline preload="none" poster="{{ '/assets/video/f450-flight-demo-cropped.jpg' | relative_url }}" aria-label="Code-controlled F450 drone taking off, flying, and landing">
           <source src="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}" type="video/mp4">
-          <a href="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}">Watch the F450 flight demonstration</a>
+          <a href="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}">Watch the automated F450 flight demonstration</a>
         </video>
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
-          <strong>From hardware to flight</strong>
-          <span>Hardware is hard—especially after a rough landing. I build UAVs from scratch, repair them, conduct outdoor flights, and design Raspberry Pi-based payloads.</span>
+          <strong>From hardware to automated flight</strong>
+          <span>Hardware is hard—especially after a rough landing. I build UAVs from scratch, repair them, fly outdoors, and design Raspberry Pi-based payloads. This F450 flight is automated through code, not manually piloted.</span>
         </div>
       </article>
     </div>
