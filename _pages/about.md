@@ -135,8 +135,8 @@ latest_posts:
         </video>
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
-          <strong>From hardware to automated flight</strong>
-          <span>I build UAVs from scratch, repair them, fly outdoors, and design Raspberry Pi-based payloads. This F450 flight is automated through code, not manually piloted.</span>
+          <strong>UAV engineering &amp; automated flight</strong>
+          <span>I build UAVs from scratch, repair them, fly outdoors, and design Raspberry Pi-based payloads. The F450 video shows an automated, code-controlled flight.</span>
         </div>
       </article>
     </div>
