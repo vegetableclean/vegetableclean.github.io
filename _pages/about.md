@@ -129,14 +129,14 @@ latest_posts:
         </div>
       </article>
       <article class="about-featured-card">
-        <video controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/video/f450-flight-demo-cropped.jpg' | relative_url }}" aria-label="Code-controlled F450 drone taking off, flying, and landing">
+        <video controls autoplay muted loop playsinline preload="metadata" poster="{{ '/assets/video/f450-flight-demo-cropped.jpg' | relative_url }}" aria-label="F450 drone performing a fully autonomous waypoint flight">
           <source src="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}" type="video/mp4">
           <a href="{{ '/assets/video/f450-flight-demo-cropped.mp4' | relative_url }}">Watch the automated F450 flight demonstration</a>
         </video>
         <div class="about-featured-copy">
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
           <strong>UAV engineering &amp; automated flight</strong>
-          <span>Building and repairing UAVs from the component level has deepened my respect for hardware design. I also fly outdoors, design Raspberry Pi-based payloads, and program automated flight, as shown in the F450 video.</span>
+          <span>Building and repairing UAVs from the component level has deepened my respect for hardware design. I also fly outdoors and design Raspberry Pi-based payloads. The F450 video shows a fully autonomous, code-programmed waypoint flight.</span>
         </div>
       </article>
     </div>
