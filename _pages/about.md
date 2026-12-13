@@ -50,21 +50,6 @@ latest_posts:
         </div>
         <div class="about-support"><span>Research sponsor</span><a href="https://www.quanser.com/" aria-label="Quanser official website"><img src="{{ '/assets/img/partner-quanser-wordmark.svg' | relative_url }}" alt="Quanser" loading="lazy"></a></div>
         <p class="about-support-detail">QDrone &amp; QCar research support.</p>
-        <div class="about-quanser-projects">
-          <span>Featured in Quanser's Community Showcase</span>
-          <div class="about-quanser-links">
-            <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive">
-              <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
-              <span><strong>QCar TouchDrive</strong><small>Phone-based control for physical and virtual QCar</small></span>
-              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-            <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/2_research/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar2_ObstacleResilience">
-              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-              <span><strong>QCar 2 Obstacle Response &amp; Recovery</strong><small>Restoring safe behavior after software tampering</small></span>
-              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
-            </a>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -145,6 +130,37 @@ latest_posts:
           <span class="about-featured-type">UAV engineering &middot; Additional capabilities</span>
           <strong>UAV engineering &amp; automated flight</strong>
           <span>Building and repairing UAVs from the component level has deepened my respect for hardware design. I also fly outdoors and design Raspberry Pi-based payloads. The F450 video shows a fully autonomous, code-programmed waypoint flight.</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="about-open-source" aria-labelledby="about-open-source-heading">
+    <h2 id="about-open-source-heading">Open-source engineering</h2>
+    <p class="about-open-source-intro">Featured in Quanser's Community Showcase</p>
+    <div class="about-open-source-grid">
+      <article class="about-open-source-card">
+        <div class="about-open-source-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+        <div class="about-open-source-content">
+          <span class="about-open-source-label">Open source &middot; QCar</span>
+          <h3>QCar TouchDrive</h3>
+          <p>Phone-based teleoperation for physical QCar and QLabs, with live telemetry and CSV logging.</p>
+          <div class="about-open-source-links">
+            <a href="https://github.com/vegetableclean/qcar-touchdrive">View code <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive">Quanser showcase <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </article>
+      <article class="about-open-source-card">
+        <div class="about-open-source-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></div>
+        <div class="about-open-source-content">
+          <span class="about-open-source-label">Open source &middot; QCar 2</span>
+          <h3>Obstacle Response &amp; Recovery</h3>
+          <p>Obstacle response and configuration recovery using vision, depth sensing, and integrity checks.</p>
+          <div class="about-open-source-links">
+            <a href="https://github.com/vegetableclean/intelligent-obstacle-resilience-av">View code <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+            <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/2_research/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar2_ObstacleResilience">Quanser showcase <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></a>
+          </div>
         </div>
       </article>
     </div>
