@@ -14,7 +14,7 @@ profile:
     <figure class="about-quote">
       <blockquote>“Hardware is hard.”</blockquote>
       <figcaption>— <a href="https://engineering.stanford.edu/news/future-robotics">Jeannette Bohg</a>, Stanford University</figcaption>
-      <p class="about-quote-response">Resilience is not just what I research.<br><strong>It is what I practice.</strong></p>
+      <p class="about-quote-response">Resilience is not just what I research.<br><strong>It is what I practice.</strong> <span role="img" aria-label="robot arm">🦾</span></p>
     </figure>
 selected_papers: false
 social: false
