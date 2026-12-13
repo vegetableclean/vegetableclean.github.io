@@ -52,10 +52,18 @@ latest_posts:
         <p class="about-support-detail">QDrone &amp; QCar research support.</p>
         <div class="about-quanser-projects">
           <span>Featured in Quanser's Community Showcase</span>
-          <ul>
-            <li><a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive">QCar TouchDrive</a> · Phone-based control for physical and virtual QCar.</li>
-            <li><a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/2_research/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar2_ObstacleResilience">QCar 2 Obstacle Response &amp; Recovery</a> · Restoring safe behavior after software tampering.</li>
-          </ul>
+          <div class="about-quanser-links">
+            <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/1_education/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar_TouchDrive">
+              <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+              <span><strong>QCar TouchDrive</strong><small>Phone-based control for physical and virtual QCar</small></span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+            <a href="https://github.com/quanser/Quanser_Academic_Resources/tree/dev-windows/8_user_content/2_research/University%20of%20Arizona_Autonomic%20Computing%20Lab_ChiehTsai_QCar2_ObstacleResilience">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <span><strong>QCar 2 Obstacle Response &amp; Recovery</strong><small>Restoring safe behavior after software tampering</small></span>
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </div>
         </div>
       </div>
     </div>

@@ -60,10 +60,14 @@
   .about-highlight .about-support-detail { margin-top: .3rem; color: var(--global-text-color-light); font-size: .82rem; }
   .about-quanser-projects { margin-top: .55rem; }
   .about-quanser-projects > span { color: var(--global-text-color-light); font-size: .78rem; }
-  .about-quanser-projects ul { margin: .3rem 0 0; padding-left: 1.1rem; font-size: .82rem; line-height: 1.55; }
-  .about-quanser-projects li + li { margin-top: .25rem; }
-  .about-quanser-projects a { color: inherit; text-decoration: underline; text-decoration-color: var(--global-divider-color); text-underline-offset: .15em; }
-  .about-quanser-projects a:hover, .about-quanser-projects a:focus-visible { color: var(--global-theme-color); }
+  .about-quanser-links { display: grid; gap: .45rem; margin-top: .45rem; }
+  .about-quanser-links a { display: grid; grid-template-columns: 1rem minmax(0, 1fr) .7rem; align-items: start; gap: .6rem; padding: .65rem .7rem; border: 1px solid var(--global-divider-color); border-radius: .35rem; color: var(--global-text-color); text-decoration: none; }
+  .about-quanser-links a:hover, .about-quanser-links a:focus-visible { border-color: var(--global-theme-color); color: var(--global-text-color); text-decoration: none; }
+  .about-quanser-links i { margin-top: .15rem; color: var(--global-theme-color); font-size: .85rem; }
+  .about-quanser-links i:last-child { color: var(--global-text-color-light); font-size: .65rem; }
+  .about-quanser-links strong, .about-quanser-links small { display: block; line-height: 1.4; }
+  .about-quanser-links strong { font-size: .82rem; font-weight: 600; }
+  .about-quanser-links small { margin-top: .15rem; color: var(--global-text-color-light); font-size: .76rem; }
   .about-section { clear: both; margin-top: 2.5rem; padding-top: 1.75rem; border-top: 1px solid var(--global-divider-color); }
   .about-research-areas { clear: both; padding-top: 1.75rem; }
   h2 { font-size: 1.65rem; margin-bottom: 1.25rem; }
